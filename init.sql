@@ -1,0 +1,22 @@
+CREATE TABLE students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    type ENUM('out_bound', 'in_bound') NOT NULL,
+    Name VARCHAR(255),
+    studentId VARCHAR(50),
+    email VARCHAR(255),
+    phone VARCHAR(20),
+    major VARCHAR(255),
+    year VARCHAR(255),
+    adviser VARCHAR(255),
+    funder VARCHAR(255),
+    project VARCHAR(255),
+    budget VARCHAR(100),
+    university VARCHAR(255),
+    country VARCHAR(100),
+    residence VARCHAR(255),
+    passportNumber VARCHAR(100),
+    fromdate VARCHAR(100),
+    todate VARCHAR(100),
+    details TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
